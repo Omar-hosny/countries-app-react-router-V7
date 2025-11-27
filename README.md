@@ -1,87 +1,91 @@
-# Welcome to React Router!
+# React Router v7 Countries Explorer
 
-A modern, production-ready template for building full-stack React applications using React Router.
+A modern, production-ready web application for exploring countries data, built with **React Router v7**, **React 19**, and **Tailwind CSS v4**.
 
-[![Open in StackBlitz](https://developer.stackblitz.com/img/open_in_stackblitz.svg)](https://stackblitz.com/github/remix-run/react-router-templates/tree/main/default)
+![Project Banner](/home-image.jpg)
 
-## Features
+## 🚀 Features
 
-- 🚀 Server-side rendering
-- ⚡️ Hot Module Replacement (HMR)
-- 📦 Asset bundling and optimization
-- 🔄 Data loading and mutations
-- 🔒 TypeScript by default
-- 🎉 TailwindCSS for styling
-- 📖 [React Router docs](https://reactrouter.com/)
+- **Real-time Data**: Fetches up-to-date country information from the [REST Countries API](https://restcountries.com/).
+- **Search & Filter**: Easily find countries by name or filter them by region (Asia, Europe, Africa, Oceania, Americas).
+- **Responsive Design**: Fully responsive layout that works seamlessly on desktop, tablet, and mobile devices.
+- **Modern UI**: Built with a clean and modern interface using Tailwind CSS and Radix UI components.
+- **Server-Side Rendering (SSR)**: Optimized for performance and SEO with React Router's SSR capabilities.
 
-## Getting Started
+## �️ Tech Stack
+
+- **Framework**: [React Router v7](https://reactrouter.com/)
+- **Library**: [React 19](https://react.dev/)
+- **Styling**: [Tailwind CSS v4](https://tailwindcss.com/)
+- **UI Components**: [Radix UI](https://www.radix-ui.com/) & [Lucide React](https://lucide.dev/)
+- **Build Tool**: [Vite](https://vitejs.dev/)
+- **Language**: TypeScript
+
+## 📦 Getting Started
+
+Follow these steps to get the project running on your local machine.
+
+### Prerequisites
+
+- Node.js (v18 or higher recommended)
+- npm (comes with Node.js)
 
 ### Installation
 
-Install the dependencies:
+1.  **Clone the repository:**
 
-```bash
-npm install
-```
+    ```bash
+    git clone https://github.com/yourusername/react-router-v7-countries.git
+    cd react-router-v7-countries
+    ```
+
+2.  **Install dependencies:**
+
+    ```bash
+    npm install
+    ```
 
 ### Development
 
-Start the development server with HMR:
+Start the development server with Hot Module Replacement (HMR):
 
 ```bash
 npm run dev
 ```
 
-Your application will be available at `http://localhost:5173`.
+Open your browser and navigate to `http://localhost:5173` to view the application.
 
-## Building for Production
+### Building for Production
 
-Create a production build:
+Create a production-ready build:
 
 ```bash
 npm run build
 ```
 
-## Deployment
-
-### Docker Deployment
-
-To build and run using Docker:
+To preview the production build locally:
 
 ```bash
-docker build -t my-app .
-
-# Run the container
-docker run -p 3000:3000 my-app
+npm run start
 ```
 
-The containerized application can be deployed to any platform that supports Docker, including:
-
-- AWS ECS
-- Google Cloud Run
-- Azure Container Apps
-- Digital Ocean App Platform
-- Fly.io
-- Railway
-
-### DIY Deployment
-
-If you're familiar with deploying Node applications, the built-in app server is production-ready.
-
-Make sure to deploy the output of `npm run build`
+## 📂 Project Structure
 
 ```
-├── package.json
-├── package-lock.json (or pnpm-lock.yaml, or bun.lockb)
-├── build/
-│   ├── client/    # Static assets
-│   └── server/    # Server-side code
+├── app/
+│   ├── components/    # Reusable UI components
+│   ├── routes/        # Application routes (pages)
+│   ├── root.tsx       # Root layout and context
+│   └── routes.ts      # Route definitions
+├── public/            # Static assets
+├── package.json       # Dependencies and scripts
+└── vite.config.ts     # Vite configuration
 ```
 
-## Styling
+## 🤝 Contributing
 
-This template comes with [Tailwind CSS](https://tailwindcss.com/) already configured for a simple default starting experience. You can use whatever CSS framework you prefer.
+Contributions are welcome! Please feel free to submit a Pull Request.
 
----
+## 📄 License
 
-Built with ❤️ using React Router.
+This project is open source and available under the MIT License.
